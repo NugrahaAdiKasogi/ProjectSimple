@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absensi Peserta Didik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📝 Absensi Peserta Didik</h1>
+        
+        <form id="form-absensi">
+            <div class="form-group">
+                <label for="nama-siswa">Nama Lengkap:</label>
+                <input 
+                    type="text" 
+                    id="nama-siswa" 
+                    placeholder="Masukkan nama Anda di sini..." 
+                    required 
+                />
+            </div>
+            <button type="submit" class="btn btn-submit">Hadir</button>
+        </form>
+
+        <hr>
+
+        <h2>Daftar Kehadiran</h2>
+        <ul id="daftar-hadir"></ul>
+        
+        <button id="hapus-data" class="btn btn-hapus">Hapus Semua Data</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
